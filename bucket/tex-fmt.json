@@ -1,12 +1,12 @@
 {
-    "version": "0.5.8",
+    "version": "0.6.0",
     "description": "An extremely fast LaTeX formatter written in Rust",
     "homepage": "https://github.com/WGUNDERWOOD/tex-fmt",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/WGUNDERWOOD/tex-fmt/releases/download/v0.5.8/tex-fmt-x86_64-windows.zip",
-            "hash": "2d4be7de5f3472ce1c09869beb95e62864c3f54243a1fc99fc7ec4cb5a428254"
+            "url": "https://github.com/WGUNDERWOOD/tex-fmt/releases/download/v0.6.0/tex-fmt-x86_64-windows.zip",
+            "hash": "9ce7b2e72d434551b7d098c13fa1a4ab66fe1a77fee9ce892fb64f583803be04"
         }
     },
     "bin": "tex-fmt.exe",
